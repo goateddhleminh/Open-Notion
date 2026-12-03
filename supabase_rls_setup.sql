@@ -1,5 +1,5 @@
 -- ==============================================================================
--- VIRTUE APP: SUPABASE ROW LEVEL SECURITY (RLS) & ACCESS CONTROL SETUP
+-- OPEN NOTION APP: SUPABASE ROW LEVEL SECURITY (RLS) & ACCESS CONTROL SETUP
 -- ==============================================================================
 -- Run this script in the Supabase Dashboard -> SQL Editor (https://supabase.com/dashboard)
 -- Project: szsxenpcyadgfpmwivqb

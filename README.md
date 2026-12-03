@@ -1,26 +1,26 @@
 <div align="center">
 
-# ⚡ Virtue
+# ⚡ Open Notion
 ### *Mastery Through Disciplined Focus*
 
 **An offline-first, zero-dependency study workstation engineered with wall-clock drift compensation, gamified progression, and zero-trust Supabase cloud sync.**
 
-[![CI / GitHub Pages](https://img.shields.io/github/actions/workflow/status/goateddhleminh/Virtue/static.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Deployment)](https://goateddhleminh.github.io/Virtue/)
-[![Version](https://img.shields.io/badge/version-2.4.0-blue.svg?style=for-the-badge&color=1E1F1F)](https://github.com/goateddhleminh/Virtue/releases)
+[![CI / GitHub Pages](https://img.shields.io/github/actions/workflow/status/goateddhleminh/Open-Notion/static.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Deployment)](https://goateddhleminh.github.io/Open-Notion/)
+[![Version](https://img.shields.io/badge/version-2.4.0-blue.svg?style=for-the-badge&color=1E1F1F)](https://github.com/goateddhleminh/Open-Notion/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge&color=7F7E82)](https://opensource.org/licenses/MIT)
 [![HTML5 / Vanilla](https://img.shields.io/badge/Stack-Pure%20HTML5%20%7C%20CSS3%20%7C%20ES6+-orange.svg?style=for-the-badge&logo=html5&logoColor=white&color=E65100)](https://developer.mozilla.org/)
 [![Supabase RLS](https://img.shields.io/badge/Security-RLS%20Enforced-green.svg?style=for-the-badge&logo=supabase&logoColor=white&color=3ECF8E)](https://supabase.com/)
 
 <br />
 
-<img src="./screenshot_dashboard_v2.png" alt="Virtue Study Station Dashboard" width="85%" style="border-radius: 18px; box-shadow: 0 20px 48px -12px rgba(0,0,0,0.18);" />
+<img src="./screenshot_dashboard_v2.png" alt="Open Notion Study Station Dashboard" width="85%" style="border-radius: 18px; box-shadow: 0 20px 48px -12px rgba(0,0,0,0.18);" />
 
 <br /><br />
 
-[⚡ Live Demo](https://goateddhleminh.github.io/Virtue/) &nbsp;•&nbsp;
+[⚡ Live Demo](https://goateddhleminh.github.io/Open-Notion/) &nbsp;•&nbsp;
 [📖 Architecture & Docs](#-tech-stack--architecture) &nbsp;•&nbsp;
 [🛡️ Security & RLS](./supabase_rls_setup.sql) &nbsp;•&nbsp;
-[🐛 Report Issue](https://github.com/goateddhleminh/Virtue/issues)
+[🐛 Report Issue](https://github.com/goateddhleminh/Open-Notion/issues)
 
 </div>
 
@@ -55,7 +55,7 @@
 
 ```mermaid
 flowchart TD
-    subgraph Client["Virtue Client (Single-File Application)"]
+    subgraph Client["Open Notion Client (Single-File Application)"]
         UI["Modern UI / Design Tokens<br/>Dashboard • Planner • Focus • Stats"]
         Engine["Wall-Clock Focus Engine<br/>Delta Epoch Calculation"]
         AuthLimiter["Security Rate Limiter<br/>Brute-Force Lockout and Cooldown"]
@@ -84,7 +84,7 @@ flowchart TD
 
 ## ⚡ Frictionless Quick Start (< 60s Setup)
 
-Virtue runs completely natively in any modern web browser. There is **no build step, no npm install, and no transpilation required**.
+Open Notion runs completely natively in any modern web browser. There is **no build step, no npm install, and no transpilation required**.
 
 ### Prerequisites
 
@@ -95,10 +95,10 @@ Virtue runs completely natively in any modern web browser. There is **no build s
 
 ```bash
 # Clone the repository
-git clone https://github.com/goateddhleminh/Virtue.git
+git clone https://github.com/goateddhleminh/Open-Notion.git
 
 # Navigate into the project directory
-cd Virtue
+cd Open-Notion
 
 # Launch directly in your default browser (macOS / Linux / Windows)
 open index.html        # macOS
@@ -120,13 +120,13 @@ Visit `http://localhost:3000` to interact with the workstation.
 
 ### 2. Environment & Config Variables
 
-Because Virtue is a zero-build client app, configuration constants reside at the top of the script tag in `index.html`:
+Because Open Notion is a zero-build client app, configuration constants reside at the top of the script tag in `index.html`:
 
 | Variable | Type | Description | Default / Fallback |
 | :--- | :--- | :--- | :--- |
 | `PRESET_SUPABASE_URL` | `String` | Supabase project REST URL | `https://szsxenpcyadgfpmwivqb.supabase.co` |
 | `PRESET_SUPABASE_KEY` | `String` | Supabase Anon/Publishable Key | Public client anon key |
-| `AUTH_RATE_LIMIT_KEY` | `String` | LocalStorage key for rate-limiting | `virtue_auth_rate_limit_v1` |
+| `AUTH_RATE_LIMIT_KEY` | `String` | LocalStorage key for rate-limiting | `open_notion_auth_rate_limit_v1` |
 | `TIMEZONE_OFFSET` | `Number` | Fixed target timezone for streak rollover | `GMT+7` (Ho Chi Minh City) |
 
 ---
@@ -134,7 +134,7 @@ Because Virtue is a zero-build client app, configuration constants reside at the
 ## 📁 Project Directory Tree
 
 ```ascii
-Virtue/
+Open-Notion/
 ├── .github/
 │   └── workflows/
 │       └── static.yml           # Automated deployment workflow to GitHub Pages
@@ -190,7 +190,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON public.studyflow_state TO authenticated;
 - [x] **v1.0**: Core stopwatch & Pomodoro timer engines with persistent local storage.
 - [x] **v2.0**: Academic resource hub, exam mark slider (0–10 scale), and life journal.
 - [x] **v2.2**: Supabase multi-device synchronization with optimistic UI updating.
-- [x] **v2.3**: Virtue minimal monochrome design system with responsive cards and clean typography.
+- [x] **v2.3**: Open Notion minimal monochrome design system with responsive cards and clean typography.
 - [x] **v2.4**: Client/server security hardening: PostgreSQL RLS policies & brute-force rate limiters.
 - [ ] **v2.5**: WebRTC peer-to-peer virtual study rooms & ambient binaural beats audio generator.
 - [ ] **v2.6**: Bi-directional export/import for Anki flashcard decks and Notion databases.
