@@ -5,7 +5,7 @@
 
 **An offline-first, zero-dependency study workstation engineered with wall-clock drift compensation, gamified progression, and zero-trust Supabase cloud sync.**
 
-[![CI / GitHub Pages](https://img.shields.io/github/actions/workflow/status/goateddhleminh/Open-Notion/static.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Deployment)](https://goateddhleminh.github.io/Open-Notion/)
+[![CI / GitHub Pages](https://img.shields.io/github/actions/workflow/status/goateddhleminh/Open-Notion/static.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Deployment)](https://open-notion-goateddhleminh.vercel.app)
 [![Version](https://img.shields.io/badge/version-2.4.0-blue.svg?style=for-the-badge&color=1E1F1F)](https://github.com/goateddhleminh/Open-Notion/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge&color=7F7E82)](https://opensource.org/licenses/MIT)
 [![HTML5 / Vanilla](https://img.shields.io/badge/Stack-Pure%20HTML5%20%7C%20CSS3%20%7C%20ES6+-orange.svg?style=for-the-badge&logo=html5&logoColor=white&color=E65100)](https://developer.mozilla.org/)
@@ -17,7 +17,7 @@
 
 <br /><br />
 
-[⚡ Live Demo](https://goateddhleminh.github.io/Open-Notion/) &nbsp;•&nbsp;
+[⚡ Live Demo](https://open-notion-goateddhleminh.vercel.app) &nbsp;•&nbsp;
 [📖 Architecture & Docs](#-tech-stack--architecture) &nbsp;•&nbsp;
 [🛡️ Security & RLS](./supabase_rls_setup.sql) &nbsp;•&nbsp;
 [🐛 Report Issue](https://github.com/goateddhleminh/Open-Notion/issues)
